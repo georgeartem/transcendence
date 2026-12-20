@@ -2,10 +2,9 @@
 **A Geometric Model for Dimensional Escape via φⁿ and Timeline Interlacing**  
 *George Artem*
 Master of Science, Information Systems - University of Washington (2020)
+PhD Student, Applied Engineering Physics - Louisiana Tech University (2026)
 
-*Independent, Senior Research Scientist xAI, founder METACAMPUS LLP*  
-*artomk@uw.edu*  
-
+*gar004@latech.edu*
 ---
 
 ***ABSTRACT***  
