@@ -14,7 +14,7 @@ A **5×5 convergence matrix** describes how thought permeates all timelines simu
 
 The hard problem of consciousness, why subjective experiences arise from physical processes, remains unsolved. 
 
-Existing models either reduce mind to neural correlates or invoke metaphysical qualia. Here we take a **geometric shortcut** and treat **thought** not as an emergent property, but as a **universally self contained 5th dimension** that we are able to formalize.
+Existing models either reduce mind to neural correlates or invoke metaphysical qualia. Here we take a **geometric shortcut** and treat **thought** not as an emergent property, but as a **universally self contained 5th dimension** that we attempt to formalize.
 
 ---
 
@@ -39,7 +39,7 @@ Though not explicitly invoked here, the uncertainty principle underpins the prob
 
 Through the Copenhagen interpretation, these probabilities manifest as a wavefunction that collapses upon measurement or decoherence. Here we treat the act of measurement, or wave function collapse as being one and the same for purposes of classical exploitation. The act of experimentation, be it detonating a bomb or colliding particles forces a resolution. 
 
-Yet, maintaining a purely Everettian view helps us to describe gravity around the wells of many worlds, and so we posit no collapse across the vast expanses of empty space; but instead, unitary evolution branching into a myriad of permissable worlds, each with its own propensity for the realization of different outcomes. Catastrophic events do occur in rare branches for each world, but conscious observers anthropically select stable continuations for themselves, diluting risks across infinities and reframe ‘probability’ as branch measure.
+Yet, maintaining a purely Everettian view helps us to describe gravity around the wells of many worlds, and so we posit no collapse across the vast expanses of empty space; but instead, unitary evolution branching into a myriad of permissible worlds, each with its own propensity for the realization of different outcomes. Catastrophic events do occur in rare branches for each world, but conscious observers anthropically select stable continuations for themselves, diluting risks across infinities and reframe ‘probability’ as branch measure.
 
 By hybridizing these via decoherence theory, where Copenhagen-like collapses emerge from Everettian dynamics in both closed and open systems, we derive a robust consensus mechanism. Risk deltas, such as the ≈3×10^{-6} between atmosphere and vacuum scenarios, become interpretive tools: in Copenhagen, they quantify gambles; in Everett, they map survival densities.
 
@@ -47,7 +47,7 @@ This synthesis draws analogies to pivotal experiments that have pushed scientifi
 
 Similarly, the LHC’s activation dismissed micro-black-hole risks at p < 10^{-40} through Hawking radiation calculations, blending quantum fields with gravity. Emerging quantum computing efforts mirror this, navigating decoherence thresholds where uncertainty limits upon error correction, though potentially transcending classical bounds.
 
-Collectively, these derivatives paint a narrative of progress: Science advances not despite quantum uncertainties, but through them, by interpreting risks across frameworks to ensure favorable odds. This paper argues that the interpretive evolution provided here is essential for navigating future frontiers, from apparent singularities and the exploration of many worlds, to the transformation of no-way-out situations from peril to promise, it anchors humanity in a stable cosmic storyline amid indescernably artificial and actual quantum flux, and offers a tool-kit for virtualizing quantum processes within a framework based on classical computation.
+Collectively, these derivatives paint a narrative of progress: Science advances not despite quantum uncertainties, but through them, by interpreting risks across frameworks to ensure favorable odds. This paper argues that the interpretive evolution provided here is essential for navigating future frontiers, from apparent singularities and the exploration of many worlds, to the transformation of no-way-out situations from peril to promise, it anchors humanity in a stable cosmic storyline amid indiscernibly artificial and actual quantum flux, and offers a tool-kit for virtualizing quantum processes within a framework based on classical computation.
 
 We begin with a simple observation:  
 > To escape a 2D plane into 3D, one does not follow the circle (2πr).  
@@ -183,7 +183,7 @@ Define:
 - **Φ⁻¹** as the 5×5 matrix with all entries equal to φ⁻¹ (where φ = (1 + √5)/2 ≈ 1.618, thus φ⁻¹ ≈ 0.618).
 - **Φ²** as the 5×5 matrix with all entries equal to φ² (φ² = φ + 1 ≈ 2.618).
 
-These matrices model uniform scaling in self-similar Mikowski space, linking to the Z₀-resonance factors (~4.48).
+These matrices model uniform scaling in self-similar Minkowski space, linking to the Z₀-resonance factors (~4.48).
 
 #### Compact Matrix Definitions are:
 
