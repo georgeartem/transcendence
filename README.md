@@ -3,8 +3,8 @@
 *George Artem*
 Master of Science, Information Systems - University of Washington (2020)
 PhD Student, Applied Engineering Physics - Louisiana Tech University (2026)
+gar004@latech.edu
 
-*gar004@latech.edu*
 ---
 
 ***ABSTRACT***  
